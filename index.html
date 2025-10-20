@@ -1,18 +1,377 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="X-UA-Compatible" content="ie=edge">
-<meta name="Description" content="Enter your description here"/>
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/css/bootstrap.min.css">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
-<link rel="stylesheet" href="assets/css/style.css">
-<title>Title</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>My Portfolio</title>
+  <!-- Bootstrap CSS -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+  <style>
+    body {
+      scroll-behavior: smooth;
+    }
+    .hero {
+      height: 100vh;
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      color: white;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+    .hero h1 {
+      font-size: 4rem;
+      font-weight: 700;
+    }
+    .hero p {
+      font-size: 1.5rem;
+      margin-top: 1rem;
+    }
+    section {
+      padding: 80px 15px;
+    }
+    .project-img {
+      cursor: pointer;
+      border-radius: 10px;
+      transition: transform 0.3s ease;
+    }
+    .project-img:hover {
+      transform: scale(1.05);
+    }
+    .skills-list {
+      list-style: none;
+      padding: 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+    .skills-list li {
+      background: #764ba2;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 50px;
+      font-weight: 600;
+    }
+    footer {
+      background-color: #222;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+  </style>
 </head>
 <body>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.9.2/umd/popper.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/js/bootstrap.min.js"></script>
+  <!-- Navbar -->
+  <nav
+    class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top"
+    aria-label="Main navigation"
+  >
+    <div class="container">
+      <a class="navbar-brand" href="#">MyPortfolio</a>
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navbarNav"
+        aria-controls="navbarNav"
+        aria-expanded="false"
+        aria-label="Toggle navigation"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div
+        class="collapse navbar-collapse justify-content-end"
+        id="navbarNav"
+      >
+        <ul class="navbar-nav">
+          <li class="nav-item">
+            <a class="nav-link" href="#hero">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#projects">Projects</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#skills">Skills</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#about">About Me</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#contact">Contact</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="hero" class="hero">
+    <div class="container">
+      <h1>Hi, I'm John Doe</h1>
+      <p>Full Stack Developer & Designer</p>
+      <a href="#projects" class="btn btn-outline-light btn-lg mt-4"
+        >View My Work</a
+      >
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="container">
+    <h2 class="text-center mb-5">Projects</h2>
+    <div class="row g-4">
+      <!-- Project 1 -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card shadow-sm">
+          <img
+            src="https://via.placeholder.com/600x400?text=Project+1"
+            class="card-img-top project-img"
+            alt="Project 1 Screenshot"
+            data-bs-toggle="modal"
+            data-bs-target="#projectModal"
+            data-title="E-commerce Website"
+            data-desc="A full-featured e-commerce platform built with React and Node.js."
+            data-img="https://via.placeholder.com/900x600?text=Project+1+Large"
+          />
+          <div class="card-body">
+            <h5 class="card-title">E-commerce Website</h5>
+            <p class="card-text">
+              React, Node.js, Express, MongoDB
+            </p>
+            <a href="https://example-ecommerce.com" target="_blank" class="btn btn-primary"
+              >Live Demo</a
+            >
+          </div>
+        </div>
+      </div>
+      <!-- Project 2 -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card shadow-sm">
+          <img
+            src="https://via.placeholder.com/600x400?text=Project+2"
+            class="card-img-top project-img"
+            alt="Project 2 Screenshot"
+            data-bs-toggle="modal"
+            data-bs-target="#projectModal"
+            data-title="Portfolio Website"
+            data-desc="Personal portfolio site built with HTML, CSS, Bootstrap and JS."
+            data-img="https://via.placeholder.com/900x600?text=Project+2+Large"
+          />
+          <div class="card-body">
+            <h5 class="card-title">Portfolio Website</h5>
+            <p class="card-text">HTML, CSS, Bootstrap, JavaScript</p>
+            <a href="https://example-portfolio.com" target="_blank" class="btn btn-primary"
+              >Live Demo</a
+            >
+          </div>
+        </div>
+      </div>
+      <!-- Project 3 -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card shadow-sm">
+          <img
+            src="https://via.placeholder.com/600x400?text=Project+3"
+            class="card-img-top project-img"
+            alt="Project 3 Screenshot"
+            data-bs-toggle="modal"
+            data-bs-target="#projectModal"
+            data-title="Task Manager App"
+            data-desc="A task manager app with user authentication and real-time sync."
+            data-img="https://via.placeholder.com/900x600?text=Project+3+Large"
+          />
+          <div class="card-body">
+            <h5 class="card-title">Task Manager App</h5>
+            <p class="card-text">Vue.js, Firebase, Tailwind CSS</p>
+            <a href="https://example-taskapp.com" target="_blank" class="btn btn-primary"
+              >Live Demo</a
+            >
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Project Modal -->
+  <div
+    class="modal fade"
+    id="projectModal"
+    tabindex="-1"
+    aria-labelledby="projectModalLabel"
+    aria-hidden="true"
+  >
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="projectModalLabel">Project Title</h5>
+          <button
+            type="button"
+            class="btn-close"
+            data-bs-dismiss="modal"
+            aria-label="Close"
+          ></button>
+        </div>
+        <div class="modal-body text-center">
+          <img
+            src=""
+            id="projectModalImg"
+            alt="Project Large Screenshot"
+            class="img-fluid rounded mb-3"
+          />
+          <p id="projectModalDesc"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Skills Section -->
+  <section id="skills" class="bg-light">
+    <div class="container">
+      <h2 class="text-center mb-5">Skills</h2>
+      <ul class="skills-list justify-content-center d-flex">
+        <li>HTML5</li>
+        <li>CSS3</li>
+        <li>JavaScript</li>
+        <li>Bootstrap</li>
+        <li>React</li>
+        <li>Node.js</li>
+        <li>Express</li>
+        <li>MongoDB</li>
+        <li>Git</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- About Me Section -->
+  <section id="about" class="container">
+    <h2 class="text-center mb-5">About Me</h2>
+    <div class="row align-items-center">
+      <div class="col-md-5">
+        <img
+          src="https://via.placeholder.com/400x400?text=My+Photo"
+          alt="John Doe"
+          class="img-fluid rounded-circle shadow"
+        />
+      </div>
+      <div class="col-md-7">
+        <p>
+          I am John Doe, a passionate Full Stack Developer with over 5 years of
+          experience creating web applications and beautiful interfaces. I
+          love working with modern technologies and turning ideas into reality.
+          When I’m not coding, you can find me exploring new technologies,
+          writing tech blogs, or hiking.
+        </p>
+        <p>
+          Feel free to check out my projects above or get in touch using the
+          contact form below!
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="bg-light">
+    <div class="container">
+      <h2 class="text-center mb-5">Contact Me</h2>
+      <form id="contactForm" class="mx-auto" style="max-width:600px;">
+        <div class="mb-3">
+          <label for="name" class="form-label">Name *</label>
+          <input
+            type="text"
+            class="form-control"
+            id="name"
+            placeholder="Your name"
+            required
+          />
+        </div>
+        <div class="mb-3">
+          <label for="email" class="form-label">Email *</label>
+          <input
+            type="email"
+            class="form-control"
+            id="email"
+            placeholder="your.email@example.com"
+            required
+          />
+        </div>
+        <div class="mb-3">
+          <label for="message" class="form-label">Message *</label>
+          <textarea
+            class="form-control"
+            id="message"
+            rows="5"
+            placeholder="Write your message here..."
+            required
+          ></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary w-100">Send Message</button>
+        <div id="formAlert" class="mt-3" style="display:none;"></div>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    &copy; 2025 John Doe. All rights reserved.
+  </footer>
+
+  <!-- Bootstrap JS + Popper -->
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"
+  ></script>
+
+  <script>
+    // Project modal content update
+    const projectModal = document.getElementById('projectModal');
+    projectModal.addEventListener('show.bs.modal', function (event) {
+      const img = event.relatedTarget;
+      const title = img.getAttribute('data-title');
+      const desc = img.getAttribute('data-desc');
+      const src = img.getAttribute('data-img');
+
+      const modalTitle = projectModal.querySelector('.modal-title');
+      const modalImg = document.getElementById('projectModalImg');
+      const modalDesc = document.getElementById('projectModalDesc');
+
+      modalTitle.textContent = title;
+      modalDesc.textContent = desc;
+      modalImg.src = src;
+      modalImg.alt = title + ' Screenshot';
+    });
+
+    // Contact form submission
+    const form = document.getElementById('contactForm');
+    const alertBox = document.getElementById('formAlert');
+
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+
+      // Simple validation
+      const name = form.name.value.trim();
+      const email = form.email.value.trim();
+      const message = form.message.value.trim();
+
+      if (!name || !email || !message) {
+        showAlert('Please fill in all fields.', 'danger');
+        return;
+      }
+
+      // Simulate sending message
+      showAlert('Sending message...', 'info');
+      setTimeout(() => {
+        showAlert('Thank you for contacting me! I will get back to you soon.', 'success');
+        form.reset();
+      }, 1500);
+    });
+
+    function showAlert(message, type) {
+      alertBox.style.display = 'block';
+      alertBox.className = `alert alert-${type}`;
+      alertBox.textContent = message;
+    }
+  </script>
 </body>
 </html>
